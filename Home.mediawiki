@@ -25,6 +25,11 @@ When you change the data model you have to define a migration by:
 
 $ python manage.py makemigrations
 
+Then every member of the team should do
+
+$ python manage.py migrate
+
+
 === Importing and exporting data ===
 It is probably a good idea to export and import data, so it can be committed to the code repository and shared by the team. 
 
