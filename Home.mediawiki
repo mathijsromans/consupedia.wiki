@@ -38,3 +38,5 @@ It is probably a good idea to export and import data, so it can be committed to 
 == Find supermarket products data ==
 There is a start-up company that collects and organizes information on the sustainability of supermarket products. This is of course very useful for this project. They have an experimental public API at http://www.thequestionmark.org/beta-api/
 
+Prices of products at different supermarkets can be found on https://superscanner.nl/.
+
